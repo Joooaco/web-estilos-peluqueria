@@ -7,6 +7,8 @@ Web donde los locales publican sus trabajos (cortes y estilos con fotos) y los u
 
 ## Estado
 
+El plan completo, con las decisiones y los próximos pasos, está en [plan.md](plan.md).
+
 - [x] **Paso 1:** base de datos y backend multi-local
 - [x] **Paso 2:** panel del local
 - [x] **Paso 3:** web del usuario
